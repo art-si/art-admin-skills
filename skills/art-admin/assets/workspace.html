@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Art Admin · 应用管理</title>
+    <link rel="stylesheet" href="workspace.css" />
+    <script defer src="workspace.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <strong class="brand"
+          ><svg viewBox="0 0 36 36" aria-hidden="true">
+            <path fill="currentColor" d="M2 30 15 5h7L9 30zM18 18l4-8 12 20h-9z" /></svg
+          >Art Admin</strong
+        >
+        <span class="crumb" data-t="path"></span>
+        <button id="lang" type="button"></button>
+        <button id="theme" type="button"></button>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="surface summary">
+        <div class="intro">
+          <div>
+            <div class="kicker">APPLICATION MANAGEMENT</div>
+            <h1 data-t="title"></h1>
+            <p data-t="lead"></p>
+          </div>
+          <div class="modes" role="group" id="modes">
+            <button type="button" data-view="cards" aria-pressed="true" data-t="cards"></button>
+            <button type="button" data-view="rows" aria-pressed="false" data-t="rows"></button>
+          </div>
+        </div>
+        <dl id="metrics"></dl>
+      </section>
+      <section class="surface content">
+        <div class="tools">
+          <label
+            ><span data-t="query"></span><input id="search" type="search" autocomplete="off"
+          /></label>
+          <label
+            ><span data-t="status"></span
+            ><select id="status">
+              <option value="all" data-t="all"></option>
+              <option value="on" data-t="on"></option>
+              <option value="off" data-t="off"></option></select
+          ></label>
+          <button type="button" id="reset" data-t="reset"></button>
+          <span id="count" role="status"></span>
+        </div>
+        <div id="result"></div>
+      </section>
+      <div class="foot"><span data-t="note"></span><strong id="notice" role="status"></strong></div>
+    </main>
+    <dialog aria-labelledby="editor-title">
+      <form id="form">
+        <div class="heading">
+          <h2 id="editor-title" data-t="editor"></h2>
+          <button id="close" type="button">×</button>
+        </div>
+        <div class="body">
+          <div id="identity"></div>
+          <label for="desc" data-t="desc"></label>
+          <textarea id="desc" required maxlength="120" rows="4" aria-describedby="hint"></textarea>
+          <p id="hint" data-t="hint"></p>
+          <p id="error" role="alert"></p>
+        </div>
+        <footer>
+          <button type="button" id="cancel" data-t="cancel"></button
+          ><button class="primary" type="submit" data-t="save"></button>
+        </footer>
+      </form>
+    </dialog>
+  </body>
+</html>

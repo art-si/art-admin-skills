@@ -1,0 +1,4 @@
+interface:
+  display_name: "Art Admin · 企业后台设计"
+  short_description: "Design and review enterprise dashboards, lists and forms"
+  default_prompt: "Use $art-admin to improve this admin workflow, preserve existing behavior, and verify the result in a browser."
